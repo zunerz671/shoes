@@ -1,0 +1,21 @@
+Exercise:
+Finish the exercise/homework from yesterday
+Create a brand new Rails API
+rails new <name of your api> --api --database=postgresql
+Create your database
+rails db:create
+Start your server
+rails server
+Test going to localhost:3000 in the browser to make sure it works
+Generate your first model
+rails generate model <model name> <attributes>:<data-type>
+Review the migration and model file to make sure they're correct
+Migrate your new database table to update your schema
+rails db:migrate
+Test creating some data and viewing it in rails console
+Create your controller
+rails generate controller <controller name>
+Create your index and show methods/actions
+Create your index and show routes
+Test it all in HTTPie
+Create a new model and controller to practice and test again
