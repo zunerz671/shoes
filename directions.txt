@@ -19,3 +19,20 @@ Create your index and show methods/actions
 Create your index and show routes
 Test it all in HTTPie
 Create a new model and controller to practice and test again
+
+---------------------
+
+Exercise:
+Implement the create action for your shoes controller
+  def create
+    shoe = Shoe.create(
+      name: params[:name],
+      manufacturer: params[:manufacturer],
+      size: params[:size]
+    )
+
+    render json: shoe
+  end
+Add the route for your shoes controller
+post "/shoes" => "shoes#create"
+Test it with HTTPie by making a POST request to localhost:3000/shoes

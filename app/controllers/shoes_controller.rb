@@ -10,4 +10,14 @@ class ShoesController < ApplicationController
 
     render json: shoe
   end
+
+  def create
+    shoe = Shoe.create(
+      brand: params[:brand],
+      make: params[:make],
+      size: params[:size]
+    )
+
+    render json: shoe
+  end
 end
