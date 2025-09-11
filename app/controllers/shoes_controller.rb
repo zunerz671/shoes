@@ -30,4 +30,12 @@ class ShoesController < ApplicationController
       size: params[:size] || shoe.size
     )
   end
+
+  def destroy
+    shoe = Shoe.find(params[:id])
+
+    shoe.destroy
+
+    render json: { message: "Shoe Deleted..." }
+  end
 end

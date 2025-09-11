@@ -55,3 +55,18 @@ Implement the update action for your shoes controller
 Add the route
 patch "/shoes/:id" => "shoes#update"
 Test it with HTTPie
+
+----------------------------
+
+Exercise:
+Implement the delete action
+  def destroy
+    shoe = Shoe.find(params[:id])
+
+    shoe.destroy
+
+    render json: { message: "Shoe Deleted..." }
+  end
+Add the route
+delete "/shoes/:id" => "shoes#destroy"
+Test it in HTTPie
