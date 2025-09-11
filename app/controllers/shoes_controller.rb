@@ -20,4 +20,14 @@ class ShoesController < ApplicationController
 
     render json: shoe
   end
+
+  def update
+    shoe = Shoe.find(params[:id])
+
+    shoe.update(
+      brand: params[:brand] || shoe.brand,
+      make: params[:make] || shoe.make,
+      size: params[:size] || shoe.size
+    )
+  end
 end

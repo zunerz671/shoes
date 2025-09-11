@@ -36,3 +36,22 @@ Implement the create action for your shoes controller
 Add the route for your shoes controller
 post "/shoes" => "shoes#create"
 Test it with HTTPie by making a POST request to localhost:3000/shoes
+
+---------------------------
+
+Exercise:
+Implement the update action for your shoes controller
+  def update
+    shoe = Shoe.find(params[:id])
+
+    shoe.update(
+      name: params[:name] || shoe.name,
+      manufacturer: params[:manufacturer] || shoe.manufacturer,
+      size: params[:size] || shoe.size
+    )
+
+    render json: shoe
+  end
+Add the route
+patch "/shoes/:id" => "shoes#update"
+Test it with HTTPie
